@@ -1,0 +1,61 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# C / C++ / Embedded Build Artifacts
+build/
+cmake-build-*/
+Debug/
+Release/
+out/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.elf
+*.bin
+*.hex
+*.axf
+*.map
+*.lst
+*.crf
+*.d
+*.dep
+.pio/
+managed_components/
+sdkconfig.old
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# EDA / Hardware Temp & Lock Files (KiCad / EasyEDA / Altium)
+*.lck
+*.bak
+*~
+*-backups/
+_autosave-*
+*.tmp
+*.log
+*.ses
+*.dsn.bak
+
+# Secrets & Local Env
+.env
+.env.*
+!.env.example
